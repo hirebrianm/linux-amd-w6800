@@ -1,0 +1,15 @@
+[Unit]
+Description=AMD Radeon Pro W6800 dynamic fan curve
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/w6800-fan-curve.py
+Restart=always
+RestartSec=2
+User=root
+KillSignal=SIGTERM
+TimeoutStopSec=10
+
+[Install]
+WantedBy=multi-user.target

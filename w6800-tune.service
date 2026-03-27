@@ -1,0 +1,11 @@
+[Unit]
+Description=Apply AMD W6800 ROCm tuning
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/w6800-tune.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
